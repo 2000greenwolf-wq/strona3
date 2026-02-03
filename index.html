@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nowoczesna Firma - Twój Partner w Biznesie</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome do ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Animacja delikatnego wejścia elementów */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- NAWIGACJA -->
+    <nav class="bg-white shadow-md fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <!-- Logo -->
+                    <a href="#" class="flex-shrink-0 flex items-center gap-2">
+                        <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <span class="font-bold text-xl text-gray-900 tracking-tight">Nova<span class="text-indigo-600">Web</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#start" class="text-gray-600 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">Start</a>
+                    <a href="#o-nas" class="text-gray-600 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">O nas</a>
+                    <a href="#uslugi" class="text-gray-600 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">Usługi</a>
+                    <a href="#kontakt" class="bg-indigo-600 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">
+                        Kontakt
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button onclick="toggleMenu()" type="button" class="text-gray-500 hover:text-gray-700 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#start" onclick="toggleMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-gray-50">Start</a>
+                <a href="#o-nas" onclick="toggleMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-gray-50">O nas</a>
+                <a href="#uslugi" onclick="toggleMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-gray-50">Usługi</a>
+                <a href="#kontakt" onclick="toggleMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-indigo-600 font-bold hover:bg-gray-50">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SEKCJA HERO -->
+    <section id="start" class="relative pt-24 pb-12 lg:pt-32 lg:pb-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="lg:col-span-6 text-center lg:text-left mb-10 lg:mb-0 fade-in-up">
+                    <span class="inline-block py-1 px-3 rounded-full bg-indigo-50 text-indigo-600 text-sm font-semibold mb-4 border border-indigo-100">
+                        🚀 Rozwiń swój biznes online
+                    </span>
+                    <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl mb-6">
+                        Tworzymy cyfrową <br>
+                        <span class="text-indigo-600">przyszłość jutra</span>
+                    </h1>
+                    <p class="mt-4 text-lg text-gray-500 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Pomagamy firmom w transformacji cyfrowej. Oferujemy nowoczesne strony internetowe, branding oraz strategie marketingowe, które przynoszą realne wyniki.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                        <a href="#kontakt" class="px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 md:py-4 md:text-lg shadow-lg shadow-indigo-200 transition-all hover:-translate-y-1">
+                            Rozpocznij współpracę
+                        </a>
+                        <a href="#uslugi" class="px-8 py-3 border border-gray-300 text-base font-medium rounded-lg text-gray-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg transition-all">
+                            Dowiedz się więcej
+                        </a>
+                    </div>
+                    
+                    <!-- Social Proof -->
+                    <div class="mt-10 flex items-center justify-center lg:justify-start gap-4 text-sm text-gray-500">
+                        <div class="flex -space-x-2">
+                            <img class="w-8 h-8 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=64&h=64" alt="User">
+                            <img class="w-8 h-8 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=64&h=64" alt="User">
+                            <img class="w-8 h-8 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=64&h=64" alt="User">
+                        </div>
+                        <p>Zaufało nam już <span class="font-bold text-gray-800">500+ klientów</span></p>
+                    </div>
+                </div>
+                
+                <!-- Obrazek Hero -->
+                <div class="lg:col-span-6 relative lg:ml-10 fade-in-up delay-200">
+                    <div class="relative rounded-2xl shadow-2xl overflow-hidden group">
+                        <div class="absolute inset-0 bg-indigo-600 mix-blend-multiply opacity-10 group-hover:opacity-0 transition-opacity duration-500"></div>
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Zespół przy pracy" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <!-- Dekoracyjny element -->
+                    <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-yellow-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-indigo-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKCJA CECHY / USŁUGI -->
+    <section id="uslugi" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-indigo-600 font-semibold tracking-wide uppercase">Nasza oferta</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Kompleksowe rozwiązania dla Twojej firmy
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Dostarczamy narzędzia i strategie, które pozwalają wyprzedzić konkurencję.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Usługa 1 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 mb-6">
+                        <i class="fa-solid fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Strony WWW</h3>
+                    <p class="text-gray-600">
+                        Projektujemy responsywne, szybkie i estetyczne strony internetowe, które przyciągają klientów i świetnie wyglądają na każdym urządzeniu.
+                    </p>
+                </div>
+
+                <!-- Usługa 2 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 mb-6">
+                        <i class="fa-solid fa-paintbrush text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">UI/UX Design</h3>
+                    <p class="text-gray-600">
+                        Tworzymy intuicyjne interfejsy użytkownika. Skupiamy się na doświadczeniu klienta, aby maksymalizować konwersję.
+                    </p>
+                </div>
+
+                <!-- Usługa 3 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-6">
+                        <i class="fa-solid fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">SEO i Marketing</h3>
+                    <p class="text-gray-600">
+                        Pozycjonujemy strony w Google i prowadzimy skuteczne kampanie reklamowe, aby Twoja firma była widoczna.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKCJA O NAS -->
+    <section id="o-nas" class="py-16 bg-indigo-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="mb-10 lg:mb-0">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Praca zespołowa" class="rounded-xl shadow-2xl border-4 border-indigo-700 transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-extrabold mb-6">Dlaczego warto nam zaufać?</h2>
+                    <p class="text-indigo-200 text-lg mb-6">
+                        Jesteśmy zespołem pasjonatów, którzy łączą technologię z kreatywnością. Nie tworzymy tylko kodu – tworzymy rozwiązania biznesowe.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-6 w-6 flex items-center justify-center rounded-full bg-indigo-500 text-white mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="ml-4 text-base text-indigo-100">Indywidualne podejście do każdego projektu.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-6 w-6 flex items-center justify-center rounded-full bg-indigo-500 text-white mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="ml-4 text-base text-indigo-100">Terminowość i transparentność działań.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-6 w-6 flex items-center justify-center rounded-full bg-indigo-500 text-white mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="ml-4 text-base text-indigo-100">Wsparcie techniczne po zakończeniu projektu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATYSTYKI -->
+    <div class="bg-indigo-800">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:py-16 sm:px-6 lg:px-8 lg:py-20">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                    Liczby mówią same za siebie
+                </h2>
+            </div>
+            <dl class="mt-10 text-center sm:max-w-3xl sm:mx-auto sm:grid sm:grid-cols-3 sm:gap-8">
+                <div class="flex flex-col">
+                    <dt class="order-2 mt-2 text-lg leading-6 font-medium text-indigo-200">Ukończonych projektów</dt>
+                    <dd class="order-1 text-5xl font-extrabold text-white">100%</dd>
+                </div>
+                <div class="flex flex-col mt-10 sm:mt-0">
+                    <dt class="order-2 mt-2 text-lg leading-6 font-medium text-indigo-200">Dostępność</dt>
+                    <dd class="order-1 text-5xl font-extrabold text-white">24/7</dd>
+                </div>
+                <div class="flex flex-col mt-10 sm:mt-0">
+                    <dt class="order-2 mt-2 text-lg leading-6 font-medium text-indigo-200">Klientów</dt>
+                    <dd class="order-1 text-5xl font-extrabold text-white">500+</dd>
+                </div>
+            </dl>
+        </div>
+    </div>
+
+    <!-- SEKCJA KONTAKT -->
+    <section id="kontakt" class="py-16 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="px-6 py-8 sm:p-10">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-gray-900">Skontaktuj się z nami</h2>
+                        <p class="mt-2 text-gray-500">Wypełnij formularz, a odezwiemy się w ciągu 24h.</p>
+                    </div>
+
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Imię i nazwisko</label>
+                            <input type="text" id="name" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 bg-gray-50" placeholder="Jan Kowalski">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Adres e-mail</label>
+                            <input type="email" id="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 bg-gray-50" placeholder="jan@przyklad.pl">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Wiadomość</label>
+                            <textarea id="message" rows="4" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 bg-gray-50" placeholder="Jak możemy Ci pomóc?"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-colors">
+                                Wyślij wiadomość <i class="fa-solid fa-paper-plane ml-2 mt-1"></i>
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Komunikat sukcesu (ukryty domyślnie) -->
+                    <div id="successMessage" class="hidden mt-4 p-4 bg-green-50 border border-green-200 rounded-md">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <i class="fa-solid fa-circle-check text-green-400"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-sm font-medium text-green-800">Wiadomość wysłana!</h3>
+                                <div class="mt-2 text-sm text-green-700">
+                                    <p>Dziękujemy za kontakt. Odpiszemy najszybciej jak to możliwe.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <!-- Dane kontaktowe -->
+            <div class="mt-10 flex justify-center space-x-8 text-gray-500">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-indigo-600"></i>
+                    <span>kontakt@novaweb.pl</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-indigo-600"></i>
+                    <span>+48 123 456 789</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <span class="font-bold text-2xl text-white tracking-tight flex items-center gap-2 mb-4">
+                    <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white text-sm">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    Nova<span class="text-indigo-500">Web</span>
+                </span>
+                <p class="text-sm text-gray-400 max-w-xs">
+                    Tworzymy cyfrowe doświadczenia, które pomagają markom rosnąć. Profesjonalizm, pasja i nowoczesne technologie.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase mb-4">Firma</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition-colors">O nas</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Kariera</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase mb-4">Legalne</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition-colors">Polityka prywatności</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Regulamin</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+            &copy; 2024 NovaWeb. Wszelkie prawa zastrzeżone. Stworzone przez AI.
+        </div>
+    </footer>
+
+    <!-- SKRYPTY -->
+    <script>
+        // Obsługa menu mobilnego
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Obsługa formularza (symulacja)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Pobieranie wartości (można tu dodać logikę wysyłania do backendu)
+            const btn = this.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            // Stan ładowania
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Wysyłanie...';
+            btn.disabled = true;
+            
+            // Symulacja opóźnienia sieciowego
+            setTimeout(() => {
+                document.getElementById('contactForm').reset();
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+                // Pokaż sukces
+                const successMsg = document.getElementById('successMessage');
+                successMsg.classList.remove('hidden');
+                
+                // Ukryj sukces po 5 sekundach
+                setTimeout(() => {
+                    successMsg.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        });
+
+        // Efekt cienia na nawigacji przy przewijaniu
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
